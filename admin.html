@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<div id="loginBox">
+<h1>Admin Login</h1>
+<input id="adminUser" placeholder="Username">
+<input id="adminPass" type="password" placeholder="Password">
+
+<button id="loginBtn">Login</button>
+
+<p id="loginError"></p>
+
+</div>
+
+
+<div id="adminPanel" style="display:none">
+
+<h1>Admin Panel</h1>
+
+<a href="index.html">User Page</a>
+
+<h2>Add Book</h2>
+
+<form id="addBookForm">
+
+<input id="title" placeholder="Title" required>
+<input id="author" placeholder="Author" required>
+<input id="isbn" placeholder="ISBN" required>
+<input id="category" placeholder="Category">
+<input id="quantity" type="number" placeholder="Quantity" required>
+<input type="file" id="coverimg">
+
+
+<button>Add Book</button>
+</form>
+
+
+<h2>Edit Book</h2>
+
+<form id="editBookForm">
+
+<input type="hidden" id="editId">
+
+<input id="editTitle">
+<input id="editAuthor">
+<input id="editIsbn">
+<input id="editCategory">
+<input id="editQuantity">
+
+
+<button>Update</button>
+</form>
+
+
+<h2>All Books</h2>
+
+<div id="books"></div>
+
+
+<h2>Borrowed Books</h2>
+
+<div id="borrowedBooksContainer"></div>
+
+</div>
+
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>

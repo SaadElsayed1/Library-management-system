@@ -1,0 +1,48 @@
+body{
+font-family:Arial;
+margin:40px;
+background:#c6c6c6;
+}
+
+input{
+display:block;
+margin:6px 0;
+padding:6px;
+}
+
+button{
+padding:6px 12px;
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+box-shadow: 0px 0px 5px  black;
+width: 100px;
+border-radius: 3px;
+}
+#addBookForm , #editBookForm{
+    display: flex;
+}
+
+.book{
+background:rgb(189, 189, 189);
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius: 15px;
+}
+
+
+
+#loginError{
+    color: red;
+    font: 700 15px sans-serif;
+}
+
+input{
+    width: 200px;
+    font: 15px sans-serif;
+    border-radius: 5px;
+    box-shadow: 0px 0px 1px  black; 
+    background-color: #cecece;
+}
